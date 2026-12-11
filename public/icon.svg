@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0c4a6e" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Waves -->
+  <path d="M72 372 Q128 340 184 372 T296 372 T408 372 T464 360" fill="none" stroke="#38bdf8" stroke-width="20" stroke-linecap="round" opacity="0.7" />
+  <path d="M56 416 Q120 384 184 416 T312 416 T440 416" fill="none" stroke="#7dd3fc" stroke-width="18" stroke-linecap="round" opacity="0.45" />
+  <!-- Boat hull -->
+  <path d="M112 288 L400 288 L360 348 L152 348 Z" fill="#ffffff" />
+  <!-- Cabin -->
+  <rect x="176" y="212" width="160" height="76" rx="14" fill="#e0f2fe" />
+  <rect x="200" y="232" width="44" height="32" rx="6" fill="#0369a1" />
+  <rect x="268" y="232" width="44" height="32" rx="6" fill="#0369a1" />
+  <!-- Mast / Ledger badge -->
+  <rect x="246" y="136" width="20" height="76" rx="8" fill="#fbbf24" />
+  <circle cx="356" cy="160" r="56" fill="#10b981" stroke="#ffffff" stroke-width="12" />
+  <text x="356" y="182" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="68">฿</text>
+</svg>
